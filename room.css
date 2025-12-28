@@ -1,0 +1,91 @@
+body {
+    font-family: sans-serif;
+    background-image: url("Images/room1.jpg"); 
+    background-color: #000;
+  background-size: contain; 
+  background-repeat: no-repeat; 
+  transition: opacity 0.5s ease-in-out; 
+    opacity: 1; 
+    margin: 0;
+    height: 100vh; 
+    
+}
+
+  body.scroll-locked {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  h1 {
+    color: #333;
+    text-align: center;
+    color: white; 
+    text-shadow:
+      -1px -1px 0 #000, 
+      1px -1px 0 #000, 
+      -1px 1px 0 #000, 
+      1px 1px 0 #000; 
+  }
+
+body.fade-out {
+    opacity: 0; 
+}
+
+main {
+    padding: 20px;
+}
+
+.room-container {
+    position: relative;
+    width: 1141px;
+    height: 599px;
+    right: 203px;
+    top: -19px;
+    margin: 20px auto;
+
+}
+
+.hotspot {
+    position: absolute;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.hotspot:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.screen {
+    clip-path: polygon(27% 0%, 100% 0%, 79% 100%, 10% 90%);
+    position: relative;
+    top: 351px;
+    right: -1052px;
+    width: 226px;
+    height: 177px;
+}
+
+.shelf {
+    bottom: -1px;
+    left: 1365px;
+    width: 110px;
+    height: 184px;
+}
+
+.trashcan {
+    bottom: 78px;
+    left: 955px;
+    width: 70px;
+    height: 209px;
+}
+
+.door {
+    top: 204px;
+    right: 530px;
+    width: 391px;
+    height: 232px;
+}
